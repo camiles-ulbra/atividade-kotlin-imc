@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">IMC-app</string>
+
+    <string name="labelTituloFormTeste">Teste de IMC</string>
+    <string name="contentDescriptionTituloFormTeste">Teste de IMC</string>
+
+    <string name="labelNome">Nome</string>
+
+    <string name="contentDescriptionPeso">Peso</string>
+    <string name="labelPeso">Peso</string>
+
+    <string name="contentDescriptionAltura">Altura</string>
+    <string name="labelAltura">Altura</string>
+
+    <string name="labelCalcularPercentual">CALCULAR</string>
+
+    <string name="labelResultadoPercentualGordura">Teste de IMC</string>
+
+    <string name="contentDescriptionResultadosTestePercentualGordura">
+        Resultados do Teste
+    </string>
+
+    <string name="labelTextTitleResultTestPercentualGordura">
+        Resultados do Teste
+    </string>
+
+    <string name="labelTextViewHeaderDensidadeCorporal">
+        Resultado
+    </string>
+    <string name="labelBotaoVoltar">VOLTAR</string>
+</resources>
+
